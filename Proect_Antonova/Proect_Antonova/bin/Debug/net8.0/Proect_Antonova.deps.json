@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Proect_Antonova/1.0.0": {
+        "runtime": {
+          "Proect_Antonova.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Proect_Antonova/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

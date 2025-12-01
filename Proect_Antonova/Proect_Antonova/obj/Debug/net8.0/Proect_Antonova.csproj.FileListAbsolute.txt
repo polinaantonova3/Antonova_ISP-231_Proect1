@@ -1,0 +1,14 @@
+C:\Users\Анастасия\source\repos\Proect_Antonova\Proect_Antonova\bin\Debug\net8.0\Proect_Antonova.exe
+C:\Users\Анастасия\source\repos\Proect_Antonova\Proect_Antonova\bin\Debug\net8.0\Proect_Antonova.deps.json
+C:\Users\Анастасия\source\repos\Proect_Antonova\Proect_Antonova\bin\Debug\net8.0\Proect_Antonova.runtimeconfig.json
+C:\Users\Анастасия\source\repos\Proect_Antonova\Proect_Antonova\bin\Debug\net8.0\Proect_Antonova.dll
+C:\Users\Анастасия\source\repos\Proect_Antonova\Proect_Antonova\bin\Debug\net8.0\Proect_Antonova.pdb
+C:\Users\Анастасия\source\repos\Proect_Antonova\Proect_Antonova\obj\Debug\net8.0\Proect_Antonova.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Анастасия\source\repos\Proect_Antonova\Proect_Antonova\obj\Debug\net8.0\Proect_Antonova.AssemblyInfoInputs.cache
+C:\Users\Анастасия\source\repos\Proect_Antonova\Proect_Antonova\obj\Debug\net8.0\Proect_Antonova.AssemblyInfo.cs
+C:\Users\Анастасия\source\repos\Proect_Antonova\Proect_Antonova\obj\Debug\net8.0\Proect_Antonova.csproj.CoreCompileInputs.cache
+C:\Users\Анастасия\source\repos\Proect_Antonova\Proect_Antonova\obj\Debug\net8.0\Proect_Antonova.dll
+C:\Users\Анастасия\source\repos\Proect_Antonova\Proect_Antonova\obj\Debug\net8.0\refint\Proect_Antonova.dll
+C:\Users\Анастасия\source\repos\Proect_Antonova\Proect_Antonova\obj\Debug\net8.0\Proect_Antonova.pdb
+C:\Users\Анастасия\source\repos\Proect_Antonova\Proect_Antonova\obj\Debug\net8.0\Proect_Antonova.genruntimeconfig.cache
+C:\Users\Анастасия\source\repos\Proect_Antonova\Proect_Antonova\obj\Debug\net8.0\ref\Proect_Antonova.dll
